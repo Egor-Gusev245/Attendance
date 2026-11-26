@@ -4,4 +4,41 @@
   <meta charset="UTF-8">
   <title>Регистрация</title> 
 </head>
+<body>
+  <h1> Регистрация </h1>
+  {% if error %}
+  <p style="color: red;">{{ error }}</p>
+  {% endif %}
+  <form method="POST">
+    {% csrf_token %}
+    <div>
+      <label> Введите имя </label>
+      <input type="text" name="name" required>
+      <label> Введите логин </label>
+      <input type="text" name="login" required>
+      <label> Введите пароль </label>
+      <input type="password" name="password" required>
+      <label>Повторите пароль:</label>
+      <input type="password" name="password_confirm" required>
+    </div>
+    <div>
+      <select name="role" required>
+        {% for value, label in roles %}
+          <option value="{{ value }}"> {{ label }}</option>
+        {% endfor %}
+      </select>
+    </div>
+    <div>
+      <select name="group">
+        <option value="">Не выбрана</option> 
+        {% for group in all_groups %}
+          <option value="{{ group.id }}">{{ group.name }}</option>
+        {% endfor %}
+      </select>
+    </div>
+    <div>
+      <button type="submit">Зарегистрироваться</button>
+    </div>
+  </form>
+</body>
 </html>

@@ -5,9 +5,10 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="83d18f9d-0e3a-4136-a557-44c5ede45995" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/attendance/choices.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/attendance/admin.py" beforeDir="false" afterPath="$PROJECT_DIR$/attendance/admin.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/attendance/choices.py" beforeDir="false" afterPath="$PROJECT_DIR$/attendance/choices.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/attendance/models.py" beforeDir="false" afterPath="$PROJECT_DIR$/attendance/models.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/attendance/templates/attendance/register.html" beforeDir="false" afterPath="$PROJECT_DIR$/attendance/templates/attendance/register.html" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/attendance/urls.py" beforeDir="false" afterPath="$PROJECT_DIR$/attendance/urls.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/attendance/views.py" beforeDir="false" afterPath="$PROJECT_DIR$/attendance/views.py" afterDir="false" />
     </list>

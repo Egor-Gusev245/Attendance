@@ -11,9 +11,9 @@ class Users(models.Model):
     name = models.CharField(max_length = 100)
     role = models.CharField(max_length = 1,
                             choices=Role.choices,
-                            default=Role.student)
+                            default=Role.STUDENT)
     login = models.CharField(max_length = 20)
-    password = models.CharField(max_length = 50)
+    password = models.CharField(max_length = 128)
     group = models.ForeignKey(Group, on_delete=models.CASCADE, null=True, blank=True)
 
     def __str__(self):
